@@ -9,6 +9,7 @@ def connect_to_router(router):
     """Simulate connecting to a router and print its details."""
     print(f"Connecting to {router['hostname']} at {router['ip']}...")
     print(f"Using username: {router['username']}")
+    print(f"Example command: 'show ip interface berief'")
     print(f"Enable password: {router['enable_password']}")
     print(f"Connection to {router['hostname']} successful!")
     print("-" * 40)
